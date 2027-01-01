@@ -1,0 +1,22 @@
+<!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>KICKMAAR: bike lo, nikal lo</title><meta name="description" content="Bikes on rent, by the day. A demo website."><meta name="theme-color" content="#0f9a94"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%23d81e0c'/><path d='M8 6h6v8l6-8h7l-8 10 8 10h-7l-6-8v8H8z' fill='%23fff4dc'/></svg>"><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body><div id="sky"></div>
+<div id="words" aria-hidden="true">
+  <p class="w hero" data-on="-1,.062"><span>BIKE LO.</span><span>NIKAL LO.</span></p>
+  <p class="w open" data-on=".1,.3"><span>KHOL KE</span><span>DEKH LO</span></p>
+  <p class="w zone" data-on=".425,.505"><span>HILLS</span></p><p class="w zone" data-on=".53,.635"><span>DESERT</span></p><p class="w zone" data-on=".66,.765"><span>BEACH</span></p><p class="w zone" data-on=".79,.87"><span>CITY</span></p>
+</div>
+<canvas id="c" aria-label="A motorcycle that bursts into its parts and rides round a tiny planet"></canvas>
+<header><a class="logo" href="#top">KICKMAAR</a><nav id="nav" aria-label="Menu"><a href="#parts">Parts</a><a href="#rides">Rides</a><a href="#rent">Rent</a></nav><button id="sound" aria-pressed="false"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9.500v5h4l5 4.500V5L7 9.500z"/><path class="w1" d="M15.500 8.500a5 5 0 0 1 0 7M18 6a8.500 8.500 0 0 1 0 12"/></svg><span>Sound off</span></button><a class="btn small" href="#rent">Take bike on rent</a><button id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button></header>
+<main>
+  <section class="s start" data-on="-1,.055"><h1>Bikes on rent, by the day.</h1><p>Chaabi lo, helmet lo, aur nikal lo.</p><a class="btn" href="#rent">Take bike on rent</a></section><p class="s hint" data-on="-1,.055">Scroll karo, bike khulegi</p>
+  <section class="s parts" data-on=".115,.285"><h2>Pehle har part check, phir chaabi.</h2></section>
+  <section class="s stop" data-on=".43,.503"><h2>Thand hogi. Jacket le lena.</h2><p>Pahadi, ₹1,199 a day</p></section>
+  <section class="s stop" data-on=".54,.633"><h2>Ret hi ret. Paani saath rakho.</h2><p>Pahadi, ₹1,199 a day</p></section>
+  <section class="s stop" data-on=".668,.763"><h2>Office ko bolo, network nahi hai.</h2><p>Beachwala, ₹899 a day</p></section>
+  <section class="s stop" data-on=".795,.868"><h2>Traffic hai? Bike hai na.</h2><p>Shehri, ₹699 a day</p></section>
+  <div id="notes"></div>
+  <form class="s card" data-on=".9,2" onsubmit="return false"><h2>Kaunsi bike? Kitne din?</h2><div id="bikes" role="group" aria-label="Bike"></div><label id="days"><span>Days</span><b></b><input type="range" min="1" max="10" value="3"></label><div class="sum"><span>Total, helmet included</span><strong id="total"></strong></div><button class="btn" id="go" type="button">Take bike on rent</button><small>Demo website. Bikes and prices are samples.</small></form>
+  <div id="ticket" role="status"><h2>Chaabi tumhari!</h2><p></p><small>Ye demo hai, asli booking nahi hui.</small><button class="btn" id="again" type="button">Phir se</button></div>
+</main>
+<div id="load" aria-hidden="true"><b>KICKMAAR</b><i></i></div>
+<script type="module" src="js/main.js"></script></body></html>

@@ -1,0 +1,10 @@
+{
+  "name": "3d-website-kit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Turn any idea into a scroll-driven 3D website",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": { "start": "node tools/serve.mjs", "cafe": "node tools/serve.mjs 5411 cafe" }
+}

@@ -1,0 +1,10 @@
+What this site is built with
+
+three.js r180, MIT License. Copyright 2010-2025 three.js authors. Full text: vendor/three-LICENSE.txt
+Fonts: Poppins and Archivo, SIL Open Font License 1.1 (https://openfontlicense.org)
+
+The motorcycle, the rider, the planet and every sound are made in this project's own code.
+KICKMAAR and its prices are a sample, not a real business.
+
+The cafe example (the cafe folder) uses the same three.js and fonts. Its glass and everything in it are made in this project's own code.
+GHOONT and its prices are a sample, not a real business.

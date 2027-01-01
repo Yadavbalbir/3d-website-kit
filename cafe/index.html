@@ -1,0 +1,16 @@
+<!doctype html><html lang="hi-Latn"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>GHOONT: cold coffee, sheeshe ke glass mein</title><meta name="description" content="A cold coffee cafe. A demo website."><meta name="theme-color" content="#ff7a59"><link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='7' fill='%231d1a3a'/><path d='M9 6h14l-2 20H11z' fill='%23fff3df'/><path d='M9.500 11h13l-.8 7H10.300z' fill='%236b3216'/></svg>"><link rel="stylesheet" href="style.css"><script type="importmap">{"imports":{"three":"./vendor/three.module.min.js","three/addons/":"./vendor/addons/"}}</script></head>
+<body><div id="sky"></div>
+<div id="words" aria-hidden="true">
+  <p class="w" data-on="-1,.07"><span>THANDA</span><span>GHOONT</span></p><p class="w one" data-on=".385,.5"><span>DOODH</span></p><p class="w one" data-on=".54,.655"><span>COFFEE</span></p><p class="w one" data-on=".67,.735"><span>BARAF</span></p><p class="w one" data-on=".75,.85"><span>JHAAG</span></p>
+</div>
+<canvas id="c" aria-label="A glass of cold coffee that comes apart and fills itself"></canvas>
+<header><a class="logo" href="#top">GHOONT</a><nav id="nav" aria-label="Menu"><a href="#inside">Andar kya hai</a><a href="#make">Kaise banti hai</a><a href="#table">Table</a></nav><a class="btn small" href="#table">Table rakh lo</a><button id="burger" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button></header>
+<main>
+  <section class="s start" data-on="-1,.06"><h1>Cold coffee, sheeshe ke glass mein.</h1><a class="btn" href="#table">Table rakh lo</a></section>
+  <p class="s line" data-on=".395,.495">Pehle thanda doodh, aadhe se thoda kam.</p><p class="s line" data-on=".55,.65">Phir coffee, dheere dheere.</p><p class="s line" data-on=".675,.735">Paanch tukde baraf.</p><p class="s line" data-on=".755,.85">Jhaag, cocoa, aur ek straw.</p>
+  <div id="notes"></div>
+  <form class="s bill" data-on=".9,2" onsubmit="return false"><h2>Kaunsi? Kitne log?</h2><div id="pick" role="group" aria-label="Cold coffee"></div><div class="row"><span>Log</span><div><button id="less" type="button" aria-label="One less">-</button><b id="n" aria-live="polite"></b><button id="more" type="button" aria-label="One more">+</button></div></div><div class="row total"><span>Total</span><strong id="sum"></strong></div><button class="btn" id="go" type="button">Table rakh lo</button><small>Demo website. Cafe and prices are samples.</small></form>
+  <div id="done" role="status"><h2>Cheers!</h2><p></p><small>Ye demo hai, asli table book nahi hui.</small><button class="btn" id="again" type="button">Phir se</button></div>
+</main>
+<div id="load" aria-hidden="true"><b>GHOONT</b></div>
+<script type="module" src="js/main.js"></script></body></html>
